@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# JUCE / builds
+build/
+Builds/
+DerivedData/
+*.jucer
+
+# IDE
+.vscode/
+.idea/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+
