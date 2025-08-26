@@ -10,9 +10,11 @@ DerivedData/
 # IDE
 .vscode/
 .idea/
+__pycache__/
 
 # CMake
 CMakeFiles/
 CMakeCache.txt
 cmake-build-*/
 
+*.wav
